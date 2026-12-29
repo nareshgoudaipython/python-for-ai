@@ -1,0 +1,5 @@
+Rich libraries and frameworks for AI. Python has ready-made tools like NumPy and Pandas for data handling, scikit-learn for machine learning, and TensorFlow and PyTorch for deep learning. Developers don't have to build algorithms from scratch, so they can build and test AI models much faster.
+
+2. Simple, readable syntax. Python reads almost like English, so it's quick to learn and write. This lets AI developers focus on solving the problem and experimenting with ideas rather than fighting complicated code. It also has a huge community, so help and tutorials are easy to find.
+
+If your assignment asks for a short answer, you can combine each into one sentence in your own words. That also helps you remember it better.
