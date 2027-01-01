@@ -1,5 +1,5 @@
 separator = "-" * 30
-
+print(separator)
 # ask the user for three inputs (input() always returns a string)
 topic = input("Enter topic: ")
 audience = input("Enter audience: ")

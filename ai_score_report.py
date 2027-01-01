@@ -9,9 +9,8 @@ print(f"Score: {score}")
 Accuracy = correct_answers / total_answers * 100
 print(f"Accuracy is : {Accuracy}%")"""
 
-
 separator = "-" * 30
-
+print(separator)
 # values exported as strings by the evaluation system
 correct_answers = "18"
 total_answers = "20"

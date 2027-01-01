@@ -28,12 +28,11 @@ So you must convert first, using int() for whole numbers and float() for decimal
 """
 
 
-
 print(5 + 2.5)
 print(int("25") + 5)
 print(float("12.5"))
-print(int(12.5))
-print(str(25))  
+print(int("12"))
+print(str(25))
 
 
 """
@@ -50,10 +49,11 @@ An int is a whole number, and it has no place to store a decimal. So when you co
 
 print(bool(0))
 print(bool(1))
-print(bool("")) #An empty string "" has no characters, so it is falsy (False).
-#Any string with at least one character is truthy (True).
-print(bool("False")) #"False" is not the boolean False. It is text made of 5 characters: F, a, l, s, e. Since the string isn't empty, Python says True. It doesn't care that the word inside is "False".
-
+print(bool(""))  # An empty string "" has no characters, so it is falsy (False).
+# Any string with at least one character is truthy (True).
+print(
+    bool("False")
+)  # "False" is not the boolean False. It is text made of 5 characters: F, a, l, s, e. Since the string isn't empty, Python says True. It doesn't care that the word inside is "False".
 
 
 print(int("25"))
@@ -67,4 +67,4 @@ ValueError: invalid literal for int() with base 10: '12.5'
 
 """
 
-print(int("12.5"))
+print(float("12.5"))

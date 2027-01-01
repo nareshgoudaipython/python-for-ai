@@ -1,0 +1,5 @@
+print("=== AI STUDY ASSISTANT ===")
+print("Course: Python for AI")
+print("Model: Demo Model")
+print("Python environment ready")
+print("Waiting for text")
